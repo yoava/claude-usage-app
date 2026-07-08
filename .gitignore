@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Widget runtime config (per-user window position / pin state)
+.claude-usage-widget.json
+
+# Claude Code per-machine state (permission grants, local paths) — never ship.
+# Project hooks for this tool live in the USER's ~/.claude/settings.json.
+.claude/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+.claude/
